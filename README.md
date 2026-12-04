@@ -32,6 +32,5 @@ I hold a technical degree in Data Networks and Telecommunications from Universid
 - **Cloud and Microsoft 365 migrations.** Helped move on-premises infrastructure to the cloud and migrate enterprise environments to Microsoft 365.
 - **CI/CD and automation.** Built continuous integration and delivery pipelines for software development teams.
 - **Monitoring and hardening.** Set up monitoring to catch infrastructure issues early and helped harden systems for a passenger transport company.
-- **Server Setup Wizard.** A Go tool to set up, configure, and start a Minecraft server on Linux or Windows. [View source](https://github.com/talejandro/minecraft_1.18.1_server_setup_wizard)
 
 If you’d like to talk about infrastructure, cloud operations, or automation, email me at [tomas@kiroku.com.ar](mailto:tomas@kiroku.com.ar).
